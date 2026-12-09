@@ -1,18 +1,19 @@
 {
-  "name": "ipykernel",
-  "version": "1.0.0",
-  "title": "مكتبة ipykernel للغة APL",
-  "description": "نواة جوبيتر. كلمات عربية للغة APL تلف حزمة ipykernel.",
-  "entry": "ipykernel_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ipykernel"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ipykernel"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ipykernel"
+ "name": "ipykernel",
+ "version": "1.0.0",
+ "title": "مكتبة ipykernel للغة APL",
+ "description": "نواة جوبيتر. كلمات عربية للغة APL تلف حزمة ipykernel.",
+ "entry": "ipykernel_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ipykernel"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ipykernel"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ipykernel",
+ "package": "ipykernel"
 }
