@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة ipykernel للغة APL
 
 نواة جوبيتر. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ipykernel`.
